@@ -1,0 +1,625 @@
+.navbar{
+    height: 70px;
+    width: 1540px;
+    border: 2px black solid;
+    background-color: black;
+}
+.spotifylogo{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    left: 15px;
+}
+.home{
+    background-color: black;
+    height: 50px;
+    width: 50px;
+    background-color:rgba(255, 255, 255, 0.14);
+    border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center; 
+   margin-left: 85px;
+   border: black;
+}
+.home:hover{
+    background-color: rgba(255, 255, 255, 0.245);
+}
+.home i {
+    font-size: 25px;
+    color: white;
+}
+.home:hover i{
+    font-size: 32px;
+}
+.navbar input[type="text"]{
+    height: 50px;
+    width: 460px;
+    position: absolute;
+    left:160px;
+    border-radius: 25px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: black;
+}
+.navbar input[type="text"]:hover{
+    background-color: rgba(255, 255, 255, 0.245);
+    
+}
+.P{
+    position: absolute;
+    right: 500px;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.47);
+    border: black;
+    font-size: 15px;
+}
+.S{
+    position: absolute;
+    left: 1045px;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.47);
+    border: black;
+    font-size: 15px;
+}
+.D{
+     position: absolute;
+    left: 1110px;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.47);
+    border: black;
+    font-size: 15px;
+}
+p{
+    position: absolute;
+    left: 1210px;
+    color: rgba(255, 255, 255, 0.47);
+    top: 5px;
+     bottom: 10px;
+    font-size: 34px;
+}
+.Install{
+   position: absolute;
+    left: 1240px;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.47);
+    border: black; 
+    font-size: 13px;
+}
+.Install i{
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.47);
+    margin-right: 5px;
+}
+.SignUp{
+       position: absolute;
+    left: 1340px;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.47);
+    border: black; 
+    font-size: 13px;
+}
+.L{
+    height: 50px;
+    width: 110px;
+        position: absolute;
+    left: 1420px;
+    top: 10px;
+    bottom: 15px;
+    background-color: white;
+    color:black;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 25px;
+    border: white;
+}
+.P:hover{
+    color: rgba(255, 255, 255, 0.615);
+    font-size: 17px;
+}
+.S:hover{
+    color: rgba(255, 255, 255, 0.615);
+    font-size: 17px;
+}
+.D:hover{
+  color: rgba(255, 255, 255, 0.615);
+  font-size: 17px;
+}
+.Install:hover{
+    color: rgba(255, 255, 255, 0.615);
+}
+.SignUp:hover{
+    color: rgba(255, 255, 255, 0.615);
+}
+.Install i:hover{
+    color: rgba(255, 255, 255, 0.615);
+}
+.L:hover{
+    height: 52px;
+    width: 112px;
+}
+.side{
+    height: 650px;
+    width: 356px;
+   background: linear-gradient(180deg, #2a2a2aab, #181818);
+    border: 2px solid black;
+    border-radius: 15px;
+    position: fixed;
+    color: white;
+    font-weight: 500;
+    padding: 10px;
+    font-size: 15px;
+}
+.side .slide1{
+    height: 140px;
+    width: 335px;
+    position: absolute;
+    background-color:rgba(255, 255, 255, 0.097);
+    border: rgba(255, 255, 255, 0.123);
+    position: absolute;
+    top: 90px;
+    right: 10px;
+    border-radius: 15px;
+    margin-left: 3.6px;
+    z-index: 1;
+}
+.side button{
+    position: absolute;
+    left: 230px;
+    border-radius: 15px;
+    height: 35px;
+    width: 95px;
+    font-family: 'Poppins',sans-serif;
+    background-color:rgba(255, 255, 255, 0.097);
+    border: rgba(255, 255, 255, 0.097);
+    color: white;
+}
+.slide2{
+    height: 140px;
+    width: 335px;
+    position: absolute;
+    background-color:rgba(255, 255, 255, 0.097);
+    border: rgba(255, 255, 255, 0.123);
+    position: absolute;
+    top: 270px;
+    right: 10px;
+    border-radius: 15px;
+    margin-left: 3.6px;
+    z-index: 1;
+}
+.slide1 h1{
+    font-size: 15px;
+    padding: 10px;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 600;
+}
+.slide1 h3{
+    font-size: 13px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 500;
+}
+.slide1 button{
+    position: absolute;
+    left: 5px;
+    font-size: 12px;
+    font-family: 'Poppins',sans-serif;
+     width: 120px;
+     font-weight: 700;
+     background-color: white;
+     color: black;
+}
+.slide2 h1{
+     font-size: 15px;
+    padding: 10px;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 600;
+}
+.slide2 h3{
+        font-size: 13px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 500;
+}
+.slide2 button{
+        position: absolute;
+    left: 5px;
+    font-size: 12px;
+    font-family: 'Poppins',sans-serif;
+     width: 140px;
+     font-weight: 700;
+     background-color: white;
+     color: black;
+     padding: 5px;
+}
+.i{
+    position: absolute;
+    top: 450px;
+    padding-left: 10px;
+    left: 15px;
+    font-family: 'Poppins',sans-serif;
+    font-size: 10px;
+}
+.j{
+    position: absolute;
+    top: 450px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    left: 75px;
+    font-size: 10px;
+}
+.k{
+  position: absolute;
+    top: 450px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    left: 205px;
+    font-size: 10px;
+}
+.i2{
+   position: absolute;
+    top: 490px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    left: 15px;
+    font-size: 10px;
+}
+.j2{
+    position: absolute;
+    top: 490px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    left: 95px;
+    font-size: 10px;
+}
+.k2{
+position: absolute;
+    top: 490px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    left: 205px;
+    font-size: 10px;
+}
+.i22{
+     position: absolute;
+    top: 530px;
+    padding-left: 10px;
+    font-family: 'Poppins',sans-serif;
+    left: 15px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.i22:hover{
+    text-decoration:underline;
+}
+.Search{
+    position: absolute;
+    top: 590px;
+    font-family: 'Poppins',sans-serif;
+    left: 0;
+    background-color: black;
+    border: white;
+}
+.Search i{
+    padding: 5px;
+}
+.music{
+    height: 1220px;
+    width:1190px;
+    position: absolute;
+    left: 370px;
+    background: #000;
+    border-radius: 16px;
+    background: linear-gradient(180deg, #2a2a2a, #181818);
+}
+body {
+  background: #000;
+  color: white;
+  font-family: 'Poppins',sans-serif;
+}
+
+.section-title {
+  margin: 20px;
+   font-family: 'Poppins',sans-serif;
+   font-size: 25px;
+}
+
+.music-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px;
+
+}
+
+.music-row::-webkit-scrollbar {
+  display: none;
+}
+
+.music-card {
+  min-width: 180px;
+  background: #181818;
+  border-radius: 12px;
+  padding: 14px;
+  transition: background 0.3s;
+  flex-shrink: 0;
+}
+
+.music-card:hover {
+  background: #282828;
+}
+
+.img-box {
+  position: relative;
+}
+
+.img-box img {
+  width: 100%;
+  height: 160px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.play-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #1db954;
+  border: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.play-btn i {
+  color: black;
+  font-size: 18px;
+}
+
+.music-card:hover .play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.music-card h4 {
+  margin: 10px 0 4px;
+  font-size: 15px;
+   font-family: 'Poppins',sans-serif;
+}
+
+.music-card h3 {
+  font-size: 13px;
+  color: #b3b3b3;
+   font-family: 'Poppins',sans-serif;
+}
+.section-title1{
+    position: absolute;
+    top: 410px;
+     font-family: 'Poppins',sans-serif;
+}
+.artists-section {
+  width: 100%;
+}
+.artist-row {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 12px;
+  scrollbar-width: none;
+}
+
+.artist-row::-webkit-scrollbar {
+  display: none;
+}
+
+.artist-card {
+  flex: 0 0 auto;
+    min-width: 180px;
+  background: #181818;
+  border-radius: 12px;
+  padding: 14px;
+  transition: background 0.3s;
+  flex-shrink: 0;
+}
+.artist-card:hover{
+    background: #282828;
+}
+.artist-card img{
+    height:160px;
+    width: 160px;
+    border-radius: 50%;
+}
+.artist-card h4{
+     margin: 10px 0 4px;
+  font-size: 15px;
+   font-family: 'Poppins',sans-serif;
+}
+.artist-card h3{
+    font-size: 13px;
+  color: #b3b3b3;
+   font-family: 'Poppins',sans-serif;
+}
+.artist-card .play-btn1 {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #1db954;
+  border: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.play-btn1 i {
+  color: black;
+  font-size: 18px;
+}
+
+.artist-card:hover .play-btn1 {
+  opacity: 1;
+  transform: translateY(0);
+}
+.section-title2 h3{
+    margin: 20px;
+   font-family: 'Poppins',sans-serif;
+   font-size: 25px;
+}
+.music-row1 {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px;
+
+}
+
+.music-row1::-webkit-scrollbar {
+  display: none;
+}
+
+.music-card1 {
+  min-width: 180px;
+  background: #181818;
+  border-radius: 12px;
+  padding: 14px;
+  transition: background 0.3s;
+  flex-shrink: 0;
+}
+
+.music-card1:hover {
+  background: #282828;
+}
+
+.img-box1 {
+  position: relative;
+}
+
+.img-box1 img {
+  width: 100%;
+  height: 160px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.play-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #1db954;
+  border: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.play-btn i {
+  color: black;
+  font-size: 18px;
+}
+
+.music-card1:hover .play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.music-card1 h4 {
+  margin: 10px 0 4px;
+  font-size: 15px;
+   font-family: 'Poppins',sans-serif;
+}
+
+.music-card1 h3 {
+  font-size: 13px;
+  color: #b3b3b3;
+   font-family: 'Poppins',sans-serif;
+}
+.spotify-footer {
+  background: #121212;
+  padding: 50px 40px 30px;
+  color: #b3b3b3;
+  margin-top: 40px;
+  position: absolute;
+  top: 1090px;
+  left: 370px;
+  width: 1190px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-col h4 {
+  color: white;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.footer-col a {
+  display: block;
+  color: #b3b3b3;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-social {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-social i {
+  width: 36px;
+  height: 36px;
+  background: #292929;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.footer-social i:hover {
+  background: #1db954;
+  color: black;
+}
+
+.footer-bottom {
+  border-top: 1px solid #2a2a2a;
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 13px;
+}
+
+
+
